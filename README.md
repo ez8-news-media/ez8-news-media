@@ -6,7 +6,7 @@ Official media hub, motorsport sponsorship updates, and community resources for 
 
 From motorsport activations at Sepang International Circuit to local gaming tournaments across the Klang Valley, **EZ8** connects Malaysian fans through live events, interactive digital experiences, and our official brand mascot, **EZ8 Neko**.
 
-* **Official Portal:** [EZ8 News](https://ez8.news/)
+* **EZ8:** [EZ8 News](https://ez8.news/)
 * **Mascot Feature:** [Meet EZ8 Neko: Official Brand Mascot](https://ez8.news/news/why-every-great-gaming-motorsport-community-needs-a-mascot-the-story-of-ez8-neko)
 
 ## Featured Event: BB: BATTLE X Tournament 2026
@@ -16,11 +16,12 @@ Malaysia’s grassroots competitive gaming scene is expanding rapidly. The upcom
 * **Tournament Guide & Bracket Rules:** [Beyblade X Tournament Malaysia 2026](https://ez8.news/news/bb-battle-x-tournament-2026-beyblade-x-malaysia-kl)
 
 ## 🏁 Official MSF Racing Sponsorship at Sepang
+
 EZ8 Motorsport is a proud title sponsor for the MSF Racing series at the Sepang International Circuit. Our platform bridges the gap between high-speed track action and digital entertainment, bringing exclusive live-timing, paddock news, and VIP event access to our community.
 
-* **Event:** MSF Racing SuperTurismo
-* **Location:** Sepang International Circuit, Malaysia
-* **Latest Coverage:** Watch our exclusive trackside interviews and race day highlights on the official EZ8 portal.
+* **Event:** MSF Racing SuperTurismo(https://ez8.news/news/category/racing)
+* **Location:** Sepang International Circuit, Malaysia(https://ez8.news/news/msf-racing-2026-round-5-sepang-schedule-race-times)
+* **Latest Coverage:** Watch our exclusive trackside interviews and race day highlights on the official EZ8 News Portal(https://ez8.news/news/ez8-motorsport-msf-racing-2026-finale-sepang)
 
 ## 📱 The EZ8 Ecosystem
 Access the full suite of EZ8 entertainment and gaming platforms directly through our verified channels:

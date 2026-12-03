@@ -25,9 +25,8 @@ EZ8 Motorsport is a proud title sponsor for the MSF Racing series at the Sepang 
 ## 📱 The EZ8 Ecosystem
 Access the full suite of EZ8 entertainment and gaming platforms directly through our verified channels:
 
-* **[EZ8 Official Portal](https://[Insert-Your-Active-Fresh-Mirror-Here].com):** Access the main platform, view live event schedules, and claim official VIP perks. 
-* **[EZ8 App Download (APK)](https://[Insert-Your-Active-Fresh-Mirror-Here].com/download):** Get the verified EZ8 Android APK for seamless mobile access and exclusive gacha mini-games.
-* **[EZ8 Login / Member Access](https://[Insert-Your-Active-Fresh-Mirror-Here].com/login):** Secure access to your EZ8 account and digital wallet.
+* **[EZ8](https://ez8.news/):** Access the main platform, view live event schedules, and claim official VIP perks. 
+
 
 ## 🛡️ Trust & Verification
 To ensure player safety and data protection (PDPA compliance), only access EZ8 services through verified links listed in this repository or our official Play Store releases. 
